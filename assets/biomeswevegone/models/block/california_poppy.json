@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/poppy",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "biomeswevegone:block/california_poppy_3d",
+	"particle": "biomeswevegone:block/california_poppy"
+  }
+}

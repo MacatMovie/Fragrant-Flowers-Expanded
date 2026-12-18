@@ -1,0 +1,79 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "block/wildflowers_3d",
+		"flowerbed": "block/wildflowers_3d",
+		"stem": "block/wildflowers_stem_3d"
+	},
+	"elements": [
+		{
+			"from": [13.15, 0, -7.7],
+			"to": [13.15, 2, -6.7],
+			"rotation": {"angle": -45, "axis": "y", "origin": [-1, 0, -3]},
+			"faces": {
+				"east": {"uv": [0, 5, 1, 7], "texture": "#stem", "tintindex": 1},
+				"west": {"uv": [0, 5, 1, 7], "texture": "#stem", "tintindex": 1}
+			}
+		},
+		{
+			"from": [12.65, 0, -7.2],
+			"to": [13.65, 2, -7.2],
+			"rotation": {"angle": -45, "axis": "y", "origin": [-1, 0, -3]},
+			"faces": {
+				"north": {"uv": [0, 5, 1, 7], "texture": "#stem", "tintindex": 1},
+				"south": {"uv": [0, 5, 1, 7], "texture": "#stem", "tintindex": 1}
+			}
+		},
+		{
+			"from": [11, 2, 3],
+			"to": [13, 2, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 1, -8]},
+			"faces": {
+				"up": {"uv": [11, 3, 13, 5], "texture": "#flowerbed"},
+				"down": {"uv": [11, 5, 13, 3], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [13, 2, 3],
+			"to": [14, 2, 5],
+			"rotation": {"angle": 22.5, "axis": "z", "origin": [13, 2, 3.5]},
+			"faces": {
+				"up": {"uv": [13, 3, 14, 5], "texture": "#flowerbed"},
+				"down": {"uv": [13, 5, 14, 3], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [11, 2, 5],
+			"to": [13, 2, 6],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [11.5, 2, 5]},
+			"faces": {
+				"up": {"uv": [11, 5, 13, 6], "texture": "#flowerbed"},
+				"down": {"uv": [11, 6, 13, 5], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [11, 2, 2],
+			"to": [13, 2, 3],
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [11.5, 2, 3]},
+			"faces": {
+				"up": {"uv": [11, 2, 13, 3], "texture": "#flowerbed"},
+				"down": {"uv": [11, 3, 13, 2], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [10, 2, 3],
+			"to": [11, 2, 5],
+			"rotation": {"angle": -22.5, "axis": "z", "origin": [11, 2, 3.5]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 0], "texture": "#flowerbed"},
+				"east": {"uv": [0, 0, 0, 0], "texture": "#flowerbed"},
+				"south": {"uv": [0, 0, 0, 0], "texture": "#flowerbed"},
+				"west": {"uv": [0, 0, 0, 0], "texture": "#flowerbed"},
+				"up": {"uv": [10, 3, 11, 5], "texture": "#flowerbed"},
+				"down": {"uv": [10, 5, 11, 3], "texture": "#flowerbed"}
+			}
+		}
+	]
+}

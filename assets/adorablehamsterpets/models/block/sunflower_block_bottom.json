@@ -1,0 +1,8 @@
+{
+  "parent": "block/sunflower_bottom",
+  "textures": {
+		"0": "block/sunflower_leaves_3d",
+		"1": "block/sunflower_stem_3d",
+		"particle": "block/sunflower_front"
+  }
+}

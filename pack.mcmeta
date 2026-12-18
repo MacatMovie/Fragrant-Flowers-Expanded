@@ -1,0 +1,34 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": {
+      "min_inclusive": 4,
+      "max_inclusive": 104
+    },
+    "min_format": 4,
+    "max_format": 104,
+    "description": "§eBees Approve! §7An expanded flower-enhancing bundle."
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": {
+          "min_inclusive": 4,
+          "max_inclusive": 64
+        },
+        "min_format": 4,
+        "max_format": 64,
+        "directory": "legacy_compat"
+      },
+      {
+        "formats": {
+          "min_inclusive": 75,
+          "max_inclusive": 104
+        },
+        "min_format": 75,
+        "max_format": 104,
+        "directory": "multi_axis"
+      }
+    ]
+  }
+}

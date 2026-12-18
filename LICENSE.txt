@@ -1,0 +1,32 @@
+Custom License / Permissions Notice
+
+Fragrant Flowers: Expanded is a resource pack bundle maintained by MacatMovie.
+It incorporates original work by Hecco (Fragrant Flowers) and Raeigor
+(Bushier Fragrance), alongside additional models, textures, fixes, and
+compatibility work by MacatMovie.
+
+The original authors retain their respective rights to their contributions.
+This bundle was created with permission from the original authors; this notice
+does not expand or replace the permissions or licenses applicable to their work.
+
+You may use this resource pack for personal gameplay. Inclusion of the unmodified
+pack in modpacks is permitted to the extent allowed by the rights and permissions
+of the respective contributors. Please preserve attribution to Hecco, Raeigor,
+and MacatMovie, and link to the original project pages where practical.
+
+Standalone reuploads, mirrors, redistribution outside modpacks, or distribution
+of modified versions of this bundle are not authorized by this notice. Such uses
+require permission from the relevant rights holders.
+
+Original works:
+- Fragrant Flowers by Hecco:
+  https://www.planetminecraft.com/texture-pack/flamboyant-flowers-the-new-3d-flowers/
+- Bushier Fragrance by Raeigor:
+  https://modrinth.com/resourcepack/bushier-fragrance
+
+Expanded bundle by MacatMovie:
+- https://github.com/MacatMovie/Fragrant-Flowers-Expanded
+
+This notice does not itself establish permission for distribution on any
+particular hosting platform. Any platform-specific restrictions imposed by the
+original rights holders still apply.

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "half=lower": [
+      { "model": "biomeswevegone:block/blue_rose_bush_bottom" },
+      { "model": "biomeswevegone:block/blue_rose_bush_bottom", "y": 180 },
+      { "model": "biomeswevegone:block/blue_rose_bush_bottom", "y": 90 },
+      { "model": "biomeswevegone:block/blue_rose_bush_bottom", "y": 270 }
+    ],
+    "half=upper": [
+      { "model": "biomeswevegone:block/blue_rose_bush_top" },
+      { "model": "biomeswevegone:block/blue_rose_bush_top", "y": 90 },
+      { "model": "biomeswevegone:block/blue_rose_bush_top", "y": 180 },
+      { "model": "biomeswevegone:block/blue_rose_bush_top", "y": 270 }
+    ]
+  }
+}

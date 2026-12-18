@@ -1,0 +1,7 @@
+{
+  "parent": "block/peony_top",
+  "textures": {
+    "0": "block/peony2_3d",
+    "particle": "block/peony_top"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/allium",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "biomeswevegone:block/white_allium_3d",
+	"particle": "biomeswevegone:block/white_allium"
+  }
+}

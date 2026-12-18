@@ -1,0 +1,7 @@
+{
+  "parent": "block/lilac_bottom",
+  "textures": {
+    "0": "block/lilac2_3d",
+    "particle": "item/lilac"
+  }
+}

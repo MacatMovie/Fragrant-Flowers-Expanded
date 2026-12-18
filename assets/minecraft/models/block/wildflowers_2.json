@@ -1,0 +1,74 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "block/wildflowers_3d",
+		"flowerbed": "block/wildflowers_3d",
+		"stem": "block/wildflowers_stem_3d"
+	},
+	"elements": [
+		{
+			"from": [3, 1, 11],
+			"to": [5, 1, 13],
+			"faces": {
+				"up": {"uv": [3, 11, 5, 13], "texture": "#flowerbed"},
+				"down": {"uv": [3, 13, 5, 11], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [5, 1, 11],
+			"to": [6, 1, 13],
+			"rotation": {"angle": 45, "axis": "z", "origin": [5, 1, 11.5]},
+			"faces": {
+				"up": {"uv": [5, 11, 6, 13], "texture": "#flowerbed"},
+				"down": {"uv": [5, 13, 6, 11], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [3, 1, 13],
+			"to": [5, 1, 14],
+			"rotation": {"angle": -45, "axis": "x", "origin": [4.5, 1, 13]},
+			"faces": {
+				"up": {"uv": [3, 13, 5, 14], "texture": "#flowerbed"},
+				"down": {"uv": [3, 14, 5, 13], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [3, 1, 10],
+			"to": [5, 1, 11],
+			"rotation": {"angle": 45, "axis": "x", "origin": [4.5, 1, 11]},
+			"faces": {
+				"up": {"uv": [3, 10, 5, 11], "texture": "#flowerbed"},
+				"down": {"uv": [3, 11, 5, 10], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [2, 1, 11],
+			"to": [3, 1, 13],
+			"rotation": {"angle": -45, "axis": "z", "origin": [3, 1, 11.5]},
+			"faces": {
+				"up": {"uv": [2, 11, 3, 13], "texture": "#flowerbed"},
+				"down": {"uv": [2, 13, 3, 11], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [10.15, 0, 6],
+			"to": [11.15, 1, 6],
+			"rotation": {"angle": -45, "axis": "y", "origin": [0, 0, 1]},
+			"faces": {
+				"north": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1},
+				"south": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1}
+			}
+		},
+		{
+			"from": [10.65, 0, 5.5],
+			"to": [10.65, 1, 6.5],
+			"rotation": {"angle": -45, "axis": "y", "origin": [0, 0, 1]},
+			"faces": {
+				"east": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1},
+				"west": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1}
+			}
+		}
+	]
+}

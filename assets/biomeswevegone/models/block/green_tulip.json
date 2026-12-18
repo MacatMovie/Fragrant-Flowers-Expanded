@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orange_tulip",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+	"0": "block/tulip_stem_3d",
+	"1": "biomeswevegone:block/green_tulip_bud_3d",
+	"particle": "biomeswevegone:block/green_tulip"
+  }
+}

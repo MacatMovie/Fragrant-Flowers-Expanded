@@ -1,0 +1,7 @@
+{
+  "parent": "block/rose_bush_top",
+  "textures": {
+    "0": "block/rose_bush3_3d",
+    "particle": "block/rose_bush_top"
+  }
+}

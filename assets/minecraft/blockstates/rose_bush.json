@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "half=lower": [
+      { "model": "block/rose_bush_bottom",  "weight": 3 },
+      { "model": "block/rose_bush_bottom",  "y": 90,  "weight": 3 },
+      { "model": "block/rose_bush_bottom",  "y": 180, "weight": 3 },
+      { "model": "block/rose_bush_bottom",  "y": 270, "weight": 3 },
+
+      { "model": "block/rose_bush_bottom1", "weight": 2 },
+      { "model": "block/rose_bush_bottom1", "y": 90,  "weight": 2 },
+      { "model": "block/rose_bush_bottom1", "y": 180, "weight": 2 },
+      { "model": "block/rose_bush_bottom1", "y": 270, "weight": 2 },
+
+      { "model": "block/rose_bush_bottom2", "weight": 1 },
+      { "model": "block/rose_bush_bottom2", "y": 90,  "weight": 1 },
+      { "model": "block/rose_bush_bottom2", "y": 180, "weight": 1 },
+      { "model": "block/rose_bush_bottom2", "y": 270, "weight": 1 },
+
+      { "model": "block/rose_bush_bottom3", "weight": 1 },
+      { "model": "block/rose_bush_bottom3", "y": 90,  "weight": 1 },
+      { "model": "block/rose_bush_bottom3", "y": 180, "weight": 1 },
+      { "model": "block/rose_bush_bottom3", "y": 270, "weight": 1 }
+    ],
+    "half=upper": [
+      { "model": "block/rose_bush_top",  "weight": 3 },
+      { "model": "block/rose_bush_top",  "y": 90,  "weight": 3 },
+      { "model": "block/rose_bush_top",  "y": 180, "weight": 3 },
+      { "model": "block/rose_bush_top",  "y": 270, "weight": 3 },
+
+      { "model": "block/rose_bush_top1", "weight": 2 },
+      { "model": "block/rose_bush_top1", "y": 90,  "weight": 2 },
+      { "model": "block/rose_bush_top1", "y": 180, "weight": 2 },
+      { "model": "block/rose_bush_top1", "y": 270, "weight": 2 },
+
+      { "model": "block/rose_bush_top2", "weight": 1 },
+      { "model": "block/rose_bush_top2", "y": 90,  "weight": 1 },
+      { "model": "block/rose_bush_top2", "y": 180, "weight": 1 },
+      { "model": "block/rose_bush_top2", "y": 270, "weight": 1 },
+
+      { "model": "block/rose_bush_top3", "weight": 1 },
+      { "model": "block/rose_bush_top3", "y": 90,  "weight": 1 },
+      { "model": "block/rose_bush_top3", "y": 180, "weight": 1 },
+      { "model": "block/rose_bush_top3", "y": 270, "weight": 1 }
+    ]
+  }
+}

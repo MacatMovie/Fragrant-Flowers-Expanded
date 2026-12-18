@@ -1,0 +1,24 @@
+Fragrant Flowers: Expanded
+
+---o---o---o---o---o---o---o---o---
+
+Credits:
+
+This bundled and expanded resource pack is based on work by the following creators:
+
+Original resource pack:
+- Fragrant Flowers by Hecco
+- https://www.planetminecraft.com/texture-pack/flamboyant-flowers-the-new-3d-flowers/
+
+Compatibility addon / expansion:
+- Bushier Fragrance by Raeigor
+- https://modrinth.com/resourcepack/bushier-fragrance
+
+Additional fixes, bundling, and expanded compatibility:
+- MacatMovie
+
+
+---o---o---o---o---o---o---o---o---
+
+Permissions:
+- Used with permission from Hecco and Raeigor.

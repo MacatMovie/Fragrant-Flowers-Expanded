@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/oxeye_daisy",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "biomeswevegone:block/orange_daisy_3d",
+	"particle": "biomeswevegone:block/orange_daisy"
+  }
+}

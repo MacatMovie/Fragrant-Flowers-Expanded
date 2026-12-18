@@ -1,0 +1,9 @@
+{
+	"render_type": "minecraft:cutout",
+  "parent": "bushierflowers:block/vanilla/orange_tulip/grown_orange_tulip_1",
+  "textures": {
+		"0": "block/tulip_stem_3d",
+		"1": "block/pink_tulip_bud_3d",
+		"particle": "block/pink_tulip"
+  }
+}
